@@ -1,9 +1,5 @@
 # ESP32-CAM Firmware
 
-This folder contains the embedded firmware for the ESP32-CAM controller.
-
-# ESP32-CAM Firmware
-
 This folder contains the Arduino firmware developed for the ESP32-CAM module used in the Smart Embedded Face Recognition Attendance System.
 
 ## Main Functions
