@@ -2,7 +2,7 @@
 
 ## 1. Face Recognition and Attendance Demonstration
 
-[Watch Face Recognition Demo](https://drive.google.com/file/d/1yjaOPkxxu4_LUyNtWM1ZQpRmfKNsfQiT/view?usp=drive_link)
+[Watch Face Recognition Demo](https://drive.google.com/file/d/1gOGaPP1x-4gBa2nXT477tdvjur-ln3bD/view?usp=sharing)
 
 ## 2. PIR Sensor and Buzzer Demonstration
 
