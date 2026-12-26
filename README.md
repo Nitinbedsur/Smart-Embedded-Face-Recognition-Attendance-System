@@ -72,7 +72,11 @@ Hardware photographs, recognition screenshots and attendance records are availab
 
 ## Project Status
 
-Academic project – Prototype and system integration.
+Individually developed engineering project – Prototype completed, with system integration and performance improvements ongoing.
+
+## Development Responsibility
+
+Individually handled the hardware integration, ESP32-CAM firmware development, Python-based face recognition application, wireless communication and attendance recording.
 
 ## Author
 
